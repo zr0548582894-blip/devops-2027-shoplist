@@ -26,3 +26,9 @@ jobs:
 
       - name: Get the code
         uses: actions/checkout@v6
+      
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: What is in the repo?
+        run: ls
