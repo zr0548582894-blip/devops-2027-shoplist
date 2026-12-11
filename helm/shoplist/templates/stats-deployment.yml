@@ -17,8 +17,8 @@ spec:
     spec:
       containers:
         - name: stats
-          image: shoplist-stats:local 
-          imagePullPolicy: Never
+          image: {{ .Values.stats.image.repository }}:{{ .Values.stats.image.tag }}
+          imagePullPolicy: {{ .Values.imagePullPolicy }}
           env:
             - name: BACKEND_URL
               value: http://backend:5000        # backend Service name, with http:// and port
